@@ -16,7 +16,7 @@ Reflectance (R) is the fraction of light power a surface reflects; bare glass re
 - R < 0.50% across 615–650 nm
 - Target FPY ≥ 95%; every layer 15–300 nm (DFM limit)
 
-## Quick start
+## Installation
 
 ```
 pip install -r requirements.txt
@@ -97,5 +97,5 @@ For baseline A, the two Ta₂O₅ layers dominate and thickness matters far more
 
 ## References
 
-- Newport, [Laser Line Antireflection V-Coatings](https://www.newport.com/n/laser-line-antireflection-v-coatings)
-- Edmund Optics, [Anti-Reflection (AR) Coatings](https://www.edmundoptics.com/knowledge-center/application-notes/optics/anti-reflection-coatings/)
+- Newport, *Laser Line Antireflection V-Coatings* (per-surface Rmax < 0.25% at 632.8 nm, 0–15° incidence): https://www.newport.com/n/laser-line-antireflection-v-coatings
+- Edmund Optics, *Anti-Reflection (AR) Coatings* application note: https://www.edmundoptics.com/knowledge-center/application-notes/optics/anti-reflection-coatings/
