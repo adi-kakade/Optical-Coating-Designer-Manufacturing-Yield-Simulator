@@ -1,0 +1,25 @@
+# Locked optical & manufacturing specification
+target_wavelength_nm: 632.8
+wavelength_range_nm: [450.0, 800.0]
+aoi_deg: 0.0
+process: IBS/IAD
+substrate: {material: fused_silica, n632: 1.457}
+high_index: {material: Ta2O5, n632: 2.12}
+low_index: {material: SiO2, n632: 1.46}
+specs:
+  R_laser_max_pct: 0.25          # single surface, 0 deg AOI
+  R_band_max_pct: 0.50           # across 615-650 nm
+  band_nm: [615.0, 650.0]
+  target_fpy_pct: 95.0
+dfm: {min_thickness_nm: 15.0, max_thickness_nm: 300.0}
+noise:
+  sigma_rand: 0.01        # independent per-layer thickness (fraction)
+  shutter_nm: 0.5         # additive per-layer error sigma (nm)
+  sigma_tool: 0.01        # correlated per-material tooling multiplier (fraction)
+  sigma_nH: 0.01          # Ta2O5 index drift per run
+  sigma_nL: 0.005         # SiO2 index drift per run
+  sigma_planetary: 0.015  # whole-stack uniformity offset (fraction)
+monte_carlo: {n_runs: 3000, seed: 42}
+note: >
+  Single-surface coherent reflectance. Real witness-coupon measurements add the
+  incoherent backside reflection (~3.46% uncoated).
